@@ -28,6 +28,30 @@
       "created_at": "2026-12-06T15:17:29.033Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "b338a025-7bdb-4760-904f-1372d94c32af",
+      "role": "user",
+      "content": "no es esa cuenta",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T15:18:28.355Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "60e58f4d-f47a-42d3-918e-ceaec711b1c3",
+      "role": "agent",
+      "content": "error: Eligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbugnlGN46m7aIMUMJHGD8c_RmeYlV_ABoX_16PqC4WQWAbtq1dqDu2GkvDt8WwxTnOeZRh5doVG7uUh4uLQNiWTeh2hDTHzHig21VrzTpaqb9hqJqVbtwYvqq1cJ2ukOHh1x3au&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser\nEligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbugnlGN46m7aIMUMJHGD8c_RmeYlV_ABoX_16PqC4WQWAbtq1dqDu2GkvDt8WwxTnOeZRh5doVG7uUh4uLQNiWTeh2hDTHzHig21VrzTpaqb9hqJqVbtwYvqq1cJ2ukOHh1x3au&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+      "status": "error",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "b338a025-7bdb-4760-904f-1372d94c32af",
+      "created_at": "2026-12-06T15:18:31.013Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
